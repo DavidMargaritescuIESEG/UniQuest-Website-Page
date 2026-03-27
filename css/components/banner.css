@@ -1,0 +1,26 @@
+
+
+.banner {
+  background-image:
+    linear-gradient(rgba(59, 130, 246, 0.5), rgba(59, 130, 246, 0.5)),
+    url("../../images-uniquest/banner.png");
+
+  background-size: cover;
+  background-position: center;
+  padding: 225px 0;
+  text-align: center;
+  color: white;
+
+}
+
+
+.banner h1 {
+  font-size: 66px;
+  margin-bottom: 50px;
+}
+
+.banner p {
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+

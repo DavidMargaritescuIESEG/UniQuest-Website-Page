@@ -1,0 +1,26 @@
+.button-blue {
+  background: #56d8d3;
+  color: white;
+  padding: 15px 40px;
+  border-radius: 25px;
+  font-size: 18px;
+  font-weight: bold;
+  text-decoration: none;
+  margin-top: 60px;
+
+}
+
+.button-blue:hover {
+  background: #8b5cf6;
+
+}
+
+
+
+.banner h1 {
+  margin-bottom: 20px;
+}
+
+.banner p {
+  margin-bottom: 60px;
+}
